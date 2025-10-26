@@ -1,0 +1,29 @@
+# 環境変数・シークレット情報
+.env
+.env.local
+*.key
+*.secret
+
+# APIキーを含む可能性のあるファイル
+config.js
+secrets.js
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ログファイル
+*.log
+npm-debug.log*
+
+# 一時ファイル
+*.tmp
+*.temp
